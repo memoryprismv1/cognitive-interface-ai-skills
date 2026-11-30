@@ -1,0 +1,19 @@
+{
+  "repository": "memoryprismv1/cognitive-interface-ai-skills",
+  "local_branch": "tests/claude-packet-2026-11-29",
+  "upstream_main_commit": "cc68126c9b847a2ea71021e0f0d84668cba2a296",
+  "upstream_main_tree": "6671a3715835829d453009d61b05ee2ceb5b885d",
+  "claude_zip": "cognitive-interface-ai-skills-main (3).zip",
+  "baseline_zip": "cognitive-interface-ai-skills-main (2).zip",
+  "counts": {
+    "new": 325,
+    "modified": 0,
+    "unchanged": 67,
+    "excluded": 3
+  },
+  "excluded_files": [
+    "task-integrity/tests/TASK-INTEGRITY-2026-11-25-03-data/fixture-ex/__pycache__/exercises.cpython-313.pyc",
+    "automaticity/tests/AUTO-2026-11-25-01-data/author-rationale-screenshot-2026-11-26.png",
+    "automaticity/tests/AUTO-2026-11-25-01-data/author-rationale-screenshot-2026-11-26-b.png"
+  ]
+}
