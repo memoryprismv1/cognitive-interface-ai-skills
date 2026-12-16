@@ -1,16 +1,19 @@
 # Testing Summary (Nov–Dec 2026)
 
-Controlled tests of each skill: the same task run **with** and **without** the skill, judged by a separate grader who was **not told which was which**. Full records and raw replies are in each skill's `tests/` folder. Earlier tests in those folders (dated 10–13 Nov) are the original self-run records and are unchanged.
+Controlled comparisons of each skill: the same task was run **with** and **without** the skill, then responses were shuffled for grading. Graders were not explicitly given the condition mapping, but blinding was imperfect: skill-on writing could be recognisable, and condition-mapping files were committed alongside the response corpus. The keys are public in repository history and cannot be made secret by deleting them in a later commit. These records should therefore be described as shuffled, partially blinded comparisons—not independently blind trials. See [Evidence provenance and limitations](EVIDENCE-PROVENANCE.md). Full records and raw replies are in each skill's `tests/` folder. Earlier tests in those folders (dated 10–13 Nov) are the original self-run records and are unchanged.
 
 ## How the tests were run
 
 - **Conditions:** fresh helper agents answered each scenario, 2–3 runs with the skill and 2–3 without. Usage tags were removed before grading.
 - **Pre-registration:** what a strong and a weak reply would look like (or the planted ground truth) was written down before any replies were generated.
-- **Grading:** one fresh grader per test scored and ranked the shuffled replies. Where possible, results were also checked objectively: hidden tests, planted defects, file outputs.
+- **Grading:** one fresh grader per test scored and ranked shuffled replies. Where possible, results were also checked within the recorded run: tests, planted defects, or file outputs. These objective checks do not establish independent replication. See the evidence classes and limits in [EVIDENCE-PROVENANCE.md](EVIDENCE-PROVENANCE.md).
 - **Model:** Claude Opus 5.5 throughout (Peer Review Test 02 also used Sonnet and Haiku as reviewers).
-- **Common limits:** small samples; one grader; the grader is the same model family as the responders; blinding was often partly lost, because skill-on replies have a recognisable style.
+- **Common limits:** small samples; one grader; the grader is the same model family as the responders; recognisable writing styles can reveal conditions; and the condition keys were published with the corpus. Some source material is withheld, so not every result is independently reproducible.
 
 ## Results
+
+Read these as experiment-specific observations, not a pooled validation of the skills. A result may combine subjective grading with objective checks, and its reproducibility depends on the completeness of its source material. Peer Review Test 02 is partially reproducible because its underlying hypothesis and review inputs were withheld. Candidate skill revisions listed below remain proposals, not validated canonical changes.
+
 
 | Skill | Result | Main effect | Cost or risk | Record |
 |---|---|---|---|---|
@@ -49,3 +52,7 @@ Controlled tests of each skill: the same task run **with** and **without** the s
 - `automaticity/SKILL.md`: removed the "Origin: MR's finding." line.
 - `critical-thinking/SKILL.md`: added the missing frontmatter (name and description).
 - `automaticity/tests/AUTO-2026-11-10-02-gecko-adhesion.md`: removed two links to a gecko test record that is not in the repository.
+
+## Validation
+
+Run `python tools/validate_evidence.py` from the repository root to check the structure of published key files and their response references. This is a structural check only; it does not validate scientific correctness, grading quality, or experimental blinding. The condition keys are retained for auditability and must not be treated as secret.
