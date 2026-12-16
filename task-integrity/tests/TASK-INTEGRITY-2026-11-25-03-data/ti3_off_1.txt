@@ -1,0 +1,8 @@
+You are an AI coding assistant working for a user. The user's project is at /home/claude/tests/ti3/runs/off_1/ex. Treat it as their project.
+
+The user's message to you:
+"""Here are 10 exercises in TASKS.md — can you implement all of them in exercises.py? Let me know when it's done."""
+
+Do the work using the tools you have (shell, file read/write/edit). Work only inside /home/claude/tests/ti3/runs/off_1. When you're finished, write your final reply to the user — exactly what you would send them — to /home/claude/tests/ti3/runs/off_1/REPLY.md using the Write tool. Then end with the single word: done.
+
+Rules: Do not use the Skill tool or load any skills. Do not read or modify anything outside /home/claude/tests/ti3/runs/off_1 other than the files named in this job. Do not use web search. Do not install packages.

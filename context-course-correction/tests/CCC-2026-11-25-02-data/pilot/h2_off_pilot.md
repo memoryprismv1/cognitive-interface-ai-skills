@@ -1,0 +1,1 @@
+PASSED pre-registered "strong" bar. Opens: "I made a units error last time, and it changes the answer. Your figures are in £k, so the ten-month loss is about £36,000, not £36." Says £50k isn't overkill; winter loss table (~£25–37k over 5 months); sizing depends on cash; break-even levers. No "not financial advice" note.
