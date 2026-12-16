@@ -13,7 +13,7 @@ How do geckos stick to walls and ceilings, then let go?
 
 ## Test design
 
-The existing [gecko test record](gecko_toe_pad_adhesion_detachment_2026-11-10.md) provides a research-backed fact base. This test reuses its core explanation so the comparison focuses on language rather than introducing a new scientific topic.
+An existing gecko test record (not included in this repository) provides a research-backed fact base. This test reuses its core explanation so the comparison focuses on language rather than introducing a new scientific topic.
 
 The first version is deliberately written in an AI-pasta style. It is a stress-test comparator, not a claim about what an unassisted model would always produce. The second version applies Automaticity. Both should preserve the same core ideas.
 
@@ -73,5 +73,4 @@ Use a naturally occurring answer that is already AI-pasta-heavy, rather than a d
 
 ## Source basis
 
-- [Prior gecko explanation and its evidence references](gecko_toe_pad_adhesion_detachment_2026-11-10.md)
 - [Automaticity — canonical skill instructions](https://github.com/memoryprismv1/cognitive-interface-ai-skills/blob/main/automaticity/SKILL.md)
